@@ -1,0 +1,14 @@
+
+streamlit
+python-dotenv
+requests
+google-genai
+openai
+plotly
+pandas
+numpy
+PyMuPDF
+pypdf
+Pillow
+python-pptx
+pytesseract
